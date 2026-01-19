@@ -232,15 +232,3 @@ Current:
 - Controlled cron-based batching
 
 ---
-
-## Infrastructure and Deployment
-
-- Kubernetes Deployments per service
-- MongoDB deployed locally per service
-- NATS with JetStream enabled
-- Ingress routing per backend
-- Secrets injected via Kubernetes Secrets
-
----
-
-This document reflects the **actual implementation** present in the monorepo and its submodules.
