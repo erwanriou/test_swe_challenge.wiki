@@ -230,5 +230,3 @@ This convention:
 ### Processing Scalability
 Current:
 - Controlled cron-based batching
-
----
