@@ -228,5 +228,4 @@ This convention:
 - Uploader service remains lightweight and horizontally scalable
 
 ### Processing Scalability
-Current:
 - Controlled cron-based batching
